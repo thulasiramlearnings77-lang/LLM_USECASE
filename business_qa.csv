@@ -1,0 +1,48 @@
+question,answer
+Where do I create a new contract?,Create Contract (YHDCS1N) - Use this transaction to create a new contract with all necessary details.
+I need to create a contract what transaction?,Create Contract (YHDCS1N) - This is the primary transaction for creating new contracts.
+How do I make changes in an existing contract?,Change Contract (YHDCS2N) - Use this transaction to modify an existing contract details.
+How do I change a contract?,Change Contract (YHDCS2N) - Apply this transaction to make modifications to an active contract.
+How do I do a change in a contract?,Change Contract (YHDCS2N) - Navigate to the contract and use this transaction to apply changes.
+Where can I see a contract?,Display Contract (YHDCS3N) - Use this transaction to view and display contract details.
+How can I see a contract?,Display Contract (YHDCS3N) - This transaction allows you to view contract information without making changes.
+I have a contract number and I would like to see the contract displayed,Display Contract (YHDCS3N) - Enter the contract number to display all associated contract details.
+How can I see what contracts are connected to this Parent contract?,Contract Hierarchy Report (YHDCS4N) - This report shows all child contracts linked to a parent contract.
+Where do I change status PROC TO FINL?,Contract Status Maintenance (YHDCS5N) - Use this transaction to change contract status from PROC to FINL.
+Where do I change status FINL IN FILE?,Contract Status Maintenance (YHDCS5N) - This transaction manages all contract status changes including FINL transitions.
+Search for an MDCS contract,Contract Master Report (YHDCS6N) - This report allows you to search and retrieve MDCS contract details.
+How can I find all contracts belonging to a carrier?,Contract Master Report (YHDCS6N) - Search by carrier name to find all associated contracts.
+How can I find all contracts belonging to a Company Code?,Contract Master Report (YHDCS6N) - Use Company Code filter in this report to find all related contracts.
+How can I find all contracts in status RELE?,Contract Master Report (YHDCS6N) - Filter by status RELE to display all released contracts.
+How can I find all Transport Material contracts?,Contract Master Report (YHDCS6N) - Filter by contract type to find all Transport Material contracts.
+How can I find all Transport Product contracts?,Contract Master Report (YHDCS6N) - Filter by contract type to find all Transport Product contracts.
+How can I find all Transport Parts contracts?,Contract Master Report (YHDCS6N) - Filter by contract type to find all Transport Parts contracts.
+How can I find all Segment variant X contracts?,Contract Master Report (YHDCS6N) - Search by segment variant to find contracts of type X.
+How can I search for all contracts belonging to a Carrier I only know the name of?,Contract History (YHDCS7N) - This allows searching by carrier name to find related contracts.
+Where can I see what changes I have been made to a contract?,Contract History (YHDCS7N) - This transaction shows the complete change history of any contract.
+Can I look at past dates and changes has been made to a contract?,Contract History (YHDCS7N) - Yes you can review historical records of all contract modifications.
+Where can I upload several contracts items data at once?,Contract Item Mass Update (YHDCS8N) - Use this transaction for bulk uploads of contract item data.
+Where can I manually push the Distribution of a changed contract?,Contract Distribution (YHDCS9N) - This transaction allows manual pushing of distribution for changed contracts.
+Not in use add segments to contracts through upload file,Upload Segments to Contract (YHDCS10N) - This transaction is currently not in use for adding segments through file upload.
+Where can I see contract Header data only?,Contract Header Report (YHDCS12N) - This report displays only the header information of contracts without item details.
+Where can I see what the current BAF FAF data only?,Formula Based Updates (YHDCSF) - This transaction shows current BAF/FAF fuel adjustment data.
+Where can I update the BAF FAF fuel source data?,Formula Based Updates (YHDCSF) - Use this transaction to update BAF/FAF fuel source information.
+Where can I program BAF FAF updates,Formula Based Updates (YHDCSF) - You can schedule automatic BAF/FAF updates through this transaction.
+Where can I see the descriptions for all segment variants?,Maintain Segments (YMDCS_001) - This transaction displays descriptions for all available segment variants.
+How can I see the Short Field table?,Maintain Segments (YMDCS_001) - Access the Short Field table through segment maintenance.
+Where can I see the Medium Field table?,Maintain Segments (YMDCS_001) - The Medium Field table is available in segment maintenance.
+Where can I see the Long Field table?,Maintain Segments (YMDCS_001) - Find the Long Field table in the segment maintenance section.
+Where can I see if a field is Mandatory or not?,Maintain Segments (YMDCS_001) - Check field properties to see if they are marked as mandatory or optional.
+How can I see the various Print Out versions per segment variant?,Maintain Segment Output Mappings (YMDCS_006) - This transaction shows all available print output formats for each segment variant.
+Where can I clear the Distribution table?,Set up Contract Item Distribution (YMDCS_009) - Use this transaction to clear the Distribution table as needed.
+Can I designate if the Distribution table needs to be cleared?,Set up Contract Item Distribution (YMDCS_009) - Yes you can configure when the Distribution table should be cleared.
+Where can I see the IDOC settings for integrations?,Communication Settings (YMDCS_011) - This transaction displays IDOC configuration for all integrations.
+Not authorised,Attachment Defaults (YMDCS_012) - User does not have authorization for this transaction.
+I want to know what Fuel calculation types there are.,Segment Template Formula (YMDCS_013) - This transaction displays all available fuel calculation types and formulas.
+Can I see what Fuel calculation is connected to what segment?,Segment Template Formula (YMDCS_013) - Yes you can view the relationship between calculation types and segments.
+Where can I see the abbreviation for a port code?,International Port Codes (YMDCS_014) - This transaction shows the abbreviations for all port codes.
+Where are can I search for an existing port code?,International Port Codes (YMDCS_014) - Search functionality available to find specific port codes and their details.
+Where can I see the abbreviation for an Airport code?,Airport Codes (YMDCS_015) - This transaction displays abbreviations for all airport codes.
+Where can I search for an existing Airport code?,Airport Codes (YMDCS_015) - Use the search feature to find specific airport codes and information.
+Define brackets for Rate Fields,Define Brackets for Rate Fields (YMDCS_016) - This transaction allows you to set up rate brackets.
+Extra Costs/Surcharge Types,Extra Costs and Surcharge Types (YMDCS_017) - This transaction manages additional cost types and surcharges.

@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+# langchain-google-genai  # Gemini - enable when switching
+python-dotenv
+streamlit
+truststore
+pandas>=1.3.0
+scikit-learn>=1.0.0
+openpyxl>=3.0.0
